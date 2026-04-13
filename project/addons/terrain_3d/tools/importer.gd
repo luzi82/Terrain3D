@@ -61,13 +61,11 @@ func update_heights() -> void:
 
 
 func set_import_position(p_value: Vector2i) -> void:
-	import_position.x = clamp(p_value.x, -8192, 8192)
-	import_position.y = clamp(p_value.y, -8192, 8192)
+	import_position = p_value
 
 
 func set_r16_size(p_value: Vector2i) -> void:
-	r16_size.x = clamp(p_value.x, 0, 16384)
-	r16_size.y = clamp(p_value.y, 0, 16384)
+	r16_size = p_value
 
 
 func start_import() -> void:
