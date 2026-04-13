@@ -848,7 +848,7 @@ void Terrain3DData::calc_height_range(const bool p_recursive) {
  * It does NOT normalize values to 0-1. You must do that using get_min_max() and adjusting scale and offset.
  * Parameters:
  *	p_images - MapType.TYPE_MAX sized array of Images for Height, Control, Color. Images can be blank or null
- *	p_global_position - X,0,Z location on the region map. Valid range is ~ (+/-8192, +/-8192)
+ *	p_global_position - X,0,Z location on the region map. Valid range depends on region_size and REGION_MAP_SIZE.
  *	p_offset - Add this factor to all height values, can be negative
  *	p_scale - Scale all height values by this factor (applied after offset)
  */
